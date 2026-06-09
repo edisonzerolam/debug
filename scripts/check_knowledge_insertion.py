@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """检查知识文件增强插入结果"""
 
+
+# [中文说明]
+# 本文件：check_knowledge_insertion.py
+# 用途：OpenClaw 框架的核心脚本之一
+# 详细文档：请阅读对应的 SKILL.md 和 references/
+
 import sys
 import re
 from pathlib import Path

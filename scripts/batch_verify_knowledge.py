@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """批量验证知识文件增强结果"""
 
+
+# [中文说明]
+# 本文件：batch_verify_knowledge.py
+# 用途：OpenClaw 框架的核心脚本之一
+# 详细文档：请阅读对应的 SKILL.md 和 references/
+
 import json
 import sys
 from pathlib import Path
